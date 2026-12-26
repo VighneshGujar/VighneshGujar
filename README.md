@@ -17,6 +17,3 @@
 |---|---|
 | [notes-search](https://github.com/VighneshGujar/notes-search) | Finds the passage in your study notes that best matches a question (TF-IDF, scikit-learn) |
 | [python](https://github.com/VighneshGujar/python) | Python practice: OOP, data structures, JSON and exceptions |
-
-## GitHub stats
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=VighneshGujar&show_icons=true&theme=tokyonight" alt="GitHub stats" />
